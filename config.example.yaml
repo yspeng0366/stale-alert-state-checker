@@ -1,0 +1,12 @@
+# Example record shape only -- every value below is an illustrative
+# placeholder (fake ids, made-up epoch seconds), not a real alert.
+alert_id: example-alert        # example identifier
+target: example-service        # example target name
+observed_at: 1000              # example: fault observed at epoch 1000
+state_changed_at: 1500         # example: target recovered/migrated later
+latest_healthy_at: null        # example: null = unknown / none
+source_snapshot_at: 1000       # example: snapshot the alert was based on
+now: 2000                      # example: judgement time
+# Checker parameters (example values, tune to your clock discipline):
+snapshot_max_age_seconds: 900  # example threshold
+clock_skew_seconds: 5          # example tolerance
